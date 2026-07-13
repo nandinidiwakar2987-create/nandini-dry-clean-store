@@ -446,3 +446,140 @@ section {
     max-width: 900px;
     margin: auto;
 }
+```css
+.hero{
+    background: linear-gradient(135deg,#0d6efd,#00b4d8);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+    border-radius:15px;
+    margin:20px;
+}
+
+.hero h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+.hero-btn{
+    background:white;
+    color:#0d6efd;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.hero-btn:hover{
+    background:#f8f9fa;
+}
+```
+```css
+.why-us{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.features{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.feature{
+    background:#fff;
+    width:250px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.feature:hover{
+    transform:translateY(-8px);
+}
+```
+```css
+.reviews{
+    padding:50px 20px;
+    background:#f8f9fa;
+    text-align:center;
+}
+
+.review-card{
+    background:#fff;
+    max-width:500px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+```css
+.pickup{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.pickup-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.pickup-box div{
+    background:#ffffff;
+    width:220px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+```
+```css
+.faq{
+    padding:50px 20px;
+}
+
+.faq h2{
+    text-align:center;
+}
+
+.faq-item{
+    background:#fff;
+    margin:15px auto;
+    max-width:700px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+```
+```css
+.footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:50px;
+}
+
+.footer-links{
+    margin:20px 0;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.footer-links a:hover{
+    text-decoration:underline;
+}
+```
+
